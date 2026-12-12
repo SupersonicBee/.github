@@ -10,8 +10,8 @@ Supersonic Bee is an independent embedded engineering company. We develop firmwa
 
 ## Open Source
 
-- [MassCalculator](https://github.com/MassCalculator) calculates the mass of objects based on their material properties and geometry.
-- [MH Robotics](https://github.com/mh-Robotics) develops modular robotics software and autonomous mobile platforms.
+- [HexaMetric](https://github.com/HexaMetricLabs): Open-source engineering software for material, geometry, and physical property computations.
+- [SupersonicBee Robotics](https://github.com/SupersonicBeeRobotics): Open-source robotics software and modular autonomous systems.
 
 ## Contact
 
