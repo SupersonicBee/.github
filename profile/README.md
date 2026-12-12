@@ -1,18 +1,24 @@
-# Supersonic Bee
+<div align="center">
 
-**Embedded engineering for the physical world.**
+# SupersonicBee
 
-Supersonic Bee is an independent embedded engineering company. We develop firmware, bring up new boards, and build hardware-in-the-loop (HIL) test benches for teams working on medical devices, industrial controls, and machinery.
+### Embedded engineering for the physical world.
+
+We develop firmware, bring up new boards, and build hardware-in-the-loop test benches.
+
+[Website](https://supersonicbee.com/) · [Contact](mailto:contact@supersonicbee.com)
+
+</div>
+
+## About Supersonic Bee
+
+Supersonic Bee is an independent embedded engineering company. We work with teams building medical devices, industrial controls, and machinery.
 
 ## Products
 
-- [Clinnect](https://clinnect.health/) connects legacy and modern medical devices to clinical systems.
+- [Clinnect](https://github.com/clinnect) connects legacy and modern medical devices to clinical systems.
 
 ## Open Source
 
-- [HexaMetric](https://github.com/HexaMetricLabs): Open-source engineering software for material, geometry, and physical property computations.
-- [SupersonicBee Robotics](https://github.com/SupersonicBeeRobotics): Open-source robotics software and modular autonomous systems.
-
-## Contact
-
-[Website](https://supersonicbee.com/) · [Email](mailto:contact@supersonicbee.com)
+- [HexaMetric](https://github.com/HexaMetricLabs) provides engineering software for calculating physical properties from geometry and materials.
+- [SupersonicBee Robotics](https://github.com/SupersonicBeeRobotics) develops Comb, a modular autonomous mobile robot platform, and CombRover, its physical reference robot.
